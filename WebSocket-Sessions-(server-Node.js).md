@@ -7,30 +7,28 @@ proxied peer to peer functionality. It may be used directly or as a reliable fal
 ### Step 1. Install and build the Node.js server ###
 
 1. Download and install Node.js for your operating system: [https://nodejs.org/en/download/](https://nodejs.org/en/download/)<br/>(you can [get creative](https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0) with this)
-2. Download the WebSocket Sessions server for Node.js:
-[https://github.com/monicanagent/cypherpoker.js](https://github.com/monicanagent/cypherpoker.js)
-3. Download the WebSocket Sessions client for the browser:
-[https://github.com/monicanagent/cypherpoker.js](https://github.com/monicanagent/cypherpoker.js)
-4. Open a new terminal window / [Node.js command prompt](https://www.wikihow.com/Install-Node.Js-on-Windows).
-5. In the terminal window / Node.js command prompt change to the **server root directory**:<br/>
+2. Download the WebSocket Sessions client and server:
+[https://github.com/monicanagent/cypherpoker.js/](https://github.com/monicanagent/cypherpoker.js/)
+3. Open a new terminal window / [Node.js command prompt](https://www.wikihow.com/Install-Node.Js-on-Windows).
+4. In the terminal window / Node.js command prompt change to the **server root directory**:<br/>
 `cd {wherever you placed / extracted the download from Step 1.2}/trunk/src/server/`<br/>
 ...or on Windows:<br/>
 `cd {wherever you placed / extracted the download from Step 1.2}\trunk\src\server\`
-6. Install the server's dependencies (build the server) by typing:<br/>
+5. Install the server's dependencies (build the server) by typing:<br/>
 `npm install`
-7. When step 6 is complete you can...
+6. When step 5 is complete you can...
 
 ### Step 3: Start the server ###
 
-In the **server root directory** (Step 1.5), run the server with default settings by typing:<br/>
+In the **server root directory** (Step 1.4), run the server with default settings by typing:<br/>
 `npm start`
 
 ### Step 4: Test the server ###
 
 1. Change to the **client root directory**:<br/>
-`cd {wherever you placed / extracted the download from Step 1.3}/trunk/src/web/`<br/>
+`cd {wherever you placed / extracted the download from Step 1.2}/trunk/src/web/`<br/>
 ...or on Windows:<br/>
-`cd {wherever you placed / extracted the download from Step 1.3}\trunk\src\web\`
+`cd {wherever you placed / extracted the download from Step 1.2}\trunk\src\web\`
 2. Open the files `Hello.html` in a browser (direct file link or through a web server).
 3. The page should receive a response from the server's `api/Hello.js` script.
 
@@ -40,7 +38,7 @@ On most systems, typing CTRL-C in the open server window will stop the server. T
 
 ### Optional: Build server code documentation ###
 
-Change to the the **server root directory** (Step 1.5). A subfolder named `docs` will be generated here with the documentation by following these steps:
+Change to the the **server root directory** (Step 1.4). A subfolder named `docs` will be generated here with the documentation by following these steps:
 
 1. Install [JSDoc](https://www.npmjs.com/package/jsdoc) for Node.JS (you only need to do this once) by typing:<br/>
 `npm i -g jsdoc`
