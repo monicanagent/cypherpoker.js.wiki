@@ -5,7 +5,7 @@ proxied peer to peer functionality. It may be used directly or as a reliable fal
 
 ### Establishing a Session ###
 
-Ensure that the `WSS.js` script is loaded. Then:
+Ensure that [WSS.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/WSS.js) and required scripts are loaded into the browser. Then:
 
 ```
 var wssServerURL = "ws://localhost:8090";
