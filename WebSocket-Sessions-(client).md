@@ -1,7 +1,7 @@
 WebSocket Sessions (WSS) is a lightweight [JSON-RPC 2.0](https://www.jsonrpc.org/specification) protocol that extends a raw [WebSocket](https://www.w3.org/TR/websockets/) connection with
 proxied peer to peer functionality. It may be used directly or as a reliable fallback / proxy or to establish other types of peer to peer connectivity (a signaling server for [WebRTC](https://webrtc.org/), for example).
 
-**This document describes how to establish and use an open session to communicate with peers through on modern browser-based clients.**
+**This document describes how to establish and use an open session to communicate with peers through modern browser-based clients.**
 
 ### Establishing a Session ###
 
@@ -18,9 +18,6 @@ if ((WSS == undefined) || (WSS == null)) {
 
    async function startWebSocketSession(wssURL) {
       var sessionInstance = new WSS (wssURL);
-      if (sessionInstance != null) {
-         console.log ("WebSocket connected.");
-      }
       var websocket = await session.connect(wssURL);
       return (sessionInstance);
    }
