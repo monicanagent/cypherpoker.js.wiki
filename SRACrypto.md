@@ -91,7 +91,7 @@ The following file is required by [SRACrypto.js](https://github.com/monicanagent
 
 The [SRACryptoWorker.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/SRACryptoWorker.js) file is loaded dynamically into the `WorkerHost` at runtime so ensure that it's present in the same directory as `WorkerHost.js`. **DO NOT** include it in a `<script>` tag in the page HTML!
 
-### <a name="build_documentation"></a>Recommended: Build the code documentation ###
+### <a name="build_documentation"></a>Optional: Build the code documentation ###
 
 A subfolder named `docs` with the code documentation will be generated in the repository's `web` folder by following these steps:
 
