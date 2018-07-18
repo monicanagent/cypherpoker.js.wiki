@@ -16,14 +16,14 @@ proxied peer to peer functionality. It may be used directly or as a reliable fal
 `cd {wherever you placed / extracted the download from Step 1.2}\trunk\src\server\`
 5. Install the server's dependencies (build the server) by typing:<br/>
 `npm install`
-6. When step 5 is complete you can...
+6. When step 1.5 is complete you can...
 
-### Step 3: Start the server ###
+### Step 2: Start the server ###
 
 In the **server root directory** (Step 1.4), run the server with default settings by typing:<br/>
 `npm start`
 
-### Step 4: Test the server ###
+### Step 3: Test the server ###
 
 1. Change to the **client root directory**:<br/>
 `cd {wherever you placed / extracted the download from Step 1.2}/trunk/src/web/`<br/>
@@ -32,7 +32,7 @@ In the **server root directory** (Step 1.4), run the server with default setting
 2. Open the files `Hello.html` in a browser (direct file link or through a web server).
 3. The page should receive a response from the server's `api/Hello.js` script.
 
-### Step 5: Stop the server ###
+### Step 4: Stop the server ###
 
 On most systems, typing CTRL-C in the open server window will stop the server. There are [other solutions](https://serverfault.com/questions/256331/how-to-stop-node-js-server) if that doesn't work.
 
