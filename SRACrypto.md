@@ -1,6 +1,6 @@
 The SRACrypto.js library performs the basic cryptographic operations of the SRA cryptosystem, such as those used by CypherPoker.JS
 
-### Starting SRACrypto ###
+### Loading and starting SRACrypto ###
 
 **IMPORTANT!**
 
