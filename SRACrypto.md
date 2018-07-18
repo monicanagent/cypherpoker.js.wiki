@@ -93,7 +93,9 @@ The [SRACryptoWorker.js](https://github.com/monicanagent/cypherpoker.js/blob/mas
 
 ### <a name="build_documentation"></a>Optional: Build the code documentation ###
 
-A subfolder named `docs` with the code documentation will be generated in the repository's root folder by following these steps:
+The client code documentation can be accessed online at: [https://monicanagent.github.io/cypherpoker.js/web/0.0.1/SRACrypto.html](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/SRACrypto.html)
+
+...or you generate a generate it in a subfolder named `docs` in the repository's root folder by following these steps:
 
 1. [Download and install NPM / Node.JS](https://www.npmjs.com/get-npm).
 2. Download the `SRACrypto.js` file and associated scripts from:

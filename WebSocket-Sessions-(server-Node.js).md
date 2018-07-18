@@ -38,7 +38,9 @@ On most systems, typing CTRL-C in the open server window will stop the server. T
 
 ### Optional: Build server code documentation ###
 
-Change to the the **server root directory** (Step 1.4). A subfolder named `docs` will be generated here with the documentation by following these steps:
+The server code documentation can be accessed online at: [https://monicanagent.github.io/cypherpoker.js/server/0.0.1/index.html](https://monicanagent.github.io/cypherpoker.js/server/0.0.1/index.html)
+
+...or you can generate it in a subfolder named "docs" by changing to the **server root directory** (Step 1.4), and following these steps:
 
 1. Install [JSDoc](https://www.npmjs.com/package/jsdoc) for Node.JS (you only need to do this once) by typing:<br/>
 `npm i -g jsdoc`

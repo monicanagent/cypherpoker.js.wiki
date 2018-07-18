@@ -156,9 +156,9 @@ These files are required by [WSS.js](https://github.com/monicanagent/cypherpoker
 
 ### Optional: Build client code documentation ###
 
-The client code documentation can be access online at: [https://monicanagent.github.io/cypherpoker.js/web/0.0.1/SRACrypto.html](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/SRACrypto.html)
+The client code documentation can be accessed online at: [https://monicanagent.github.io/cypherpoker.js/web/0.0.1/index.html](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/index.html)
 
-Or you can generate a subfolder named `docs` in the repository's `web` folder by following these steps:
+...or you can generate it in a subfolder named `docs` folder in the repository's `web` folder by following these steps:
 
 1. [Download and install NPM / Node.JS](https://www.npmjs.com/get-npm).
 2. Download the WebSocket Sessions client and server:
