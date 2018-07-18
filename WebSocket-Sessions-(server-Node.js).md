@@ -9,8 +9,8 @@ proxied peer to peer functionality. It may be used directly or as a reliable fal
 1. Download and install Node.js for your operating system: [https://nodejs.org/en/download/](https://nodejs.org/en/download/)<br/>(you can [get creative](https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0) with this)
 2. Download the WebSocket Sessions client and server:
 [https://github.com/monicanagent/cypherpoker.js/](https://github.com/monicanagent/cypherpoker.js/)
-3. Open a new terminal window / [Node.js command prompt](https://www.wikihow.com/Install-Node.Js-on-Windows).
-4. In the terminal window / Node.js command prompt change to the **server root directory**:<br/>
+3. Open a new terminal window / command prompt.
+4. In the terminal window / command prompt change to the **server root directory**:<br/>
 `cd {wherever you placed / extracted the download from Step 1.2}/trunk/src/server/`<br/>
 ...or on Windows:<br/>
 `cd {wherever you placed / extracted the download from Step 1.2}\trunk\src\server\`

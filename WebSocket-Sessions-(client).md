@@ -153,3 +153,21 @@ These files are required by [WSS.js](https://github.com/monicanagent/cypherpoker
 - [EventPromise.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/EventPromise.js): Adds global support for binding events to Promises (`onEventPromise` function).
 - [RPC.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/RPC.js): Creates and sends [JSON-RPC 2.0](https://www.jsonrpc.org/specification) requests via XMLHTTPRequest or WebSocket transports and returns reply Promises.
 - [TextEncoder.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/TextEncoder.js): Polyfill for the [TextEncoder](https://developer.mozilla.org/en-US/docs/Web/API/TextEncoder) API. Used by WSS' [SHA256 hash function](https://github.com/monicanagent/cypherpoker.js/blob/114b9ccf7aef110b1e1f9f57451e2ff5406496df/src/web/scripts/libs/WSS.js#L41-L48) to confirm or generate private IDs as returned by the [WSS server](https://github.com/monicanagent/cypherpoker.js/wiki/WebSocket-Sessions-(server-Node.js)).
+
+### Optional: Build client code documentation ###
+
+A subfolder named `docs` with the code documentation will be generated in the repository's `web` folder by following these steps:
+
+1. [Download and install NPM / Node.JS](https://www.npmjs.com/get-npm).
+2. Download the WebSocket Sessions client and server:
+[https://github.com/monicanagent/cypherpoker.js/](https://github.com/monicanagent/cypherpoker.js/)
+3. Open a new terminal window / command prompt.
+4. In the terminal window / command prompt change to the **client root directory**:<br/>
+`cd {wherever you placed / extracted the download from Step 2}/trunk/src/web/`<br/>
+...or on Windows:<br/>
+`cd {wherever you placed / extracted the download from Step 2}\trunk\src\webr\`
+3. [Install JSDoc](https://www.npmjs.com/package/jsdoc) (you only need to do this once) by typing:<br/>
+`npm i -g jsdoc`
+4. Run the documentation script:<br/>
+`npm run-script docs`
+5. The `index.html` file in the generated `docs` folder is buried a few folders deep. It's this file that you can open in a browser to browse the in-depth code documentation.
