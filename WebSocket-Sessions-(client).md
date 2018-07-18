@@ -165,7 +165,7 @@ A subfolder named `docs` with the code documentation will be generated in the re
 4. In the terminal window / command prompt change to the **client root directory**:<br/>
 `cd {wherever you placed / extracted the download from Step 2}/trunk/src/web/`<br/>
 ...or on Windows:<br/>
-`cd {wherever you placed / extracted the download from Step 2}\trunk\src\webr\`
+`cd {wherever you placed / extracted the download from Step 2}\trunk\src\web\`
 3. [Install JSDoc](https://www.npmjs.com/package/jsdoc) (you only need to do this once) by typing:<br/>
 `npm i -g jsdoc`
 4. Run the documentation script:<br/>
