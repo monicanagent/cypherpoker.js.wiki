@@ -87,7 +87,7 @@ More examples, including handling of multiple ordered operations, can be found i
 
 The following file is required by [SRACrypto.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/SRACrypto.js) and should be loaded before the main script:
 
-- [WorkerHost.js](hhttps://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/WorkerHost.js): A (mostly) generic host script for asynchronous Web Workers.
+- [WorkerHost.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/WorkerHost.js): A (mostly) generic host script for asynchronous Web Workers.
 
 The [SRACryptoWorker.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/SRACryptoWorker.js) file is loaded dynamically into the `WorkerHost` at runtime so ensure that it's present in the same directory as `WorkerHost.js`. **DO NOT** include it in a `<script>` tag in the page HTML!
 
