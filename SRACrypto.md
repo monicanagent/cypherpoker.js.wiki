@@ -1,0 +1,1 @@
+The SRACrypto.js library performs the basic cryptographic operations of the SRA cryptosystem.
