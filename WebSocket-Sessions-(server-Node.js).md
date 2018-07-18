@@ -1,6 +1,6 @@
 WebSocket Session (WSS) is a lightweight [JSON-RPC 2.0](https://www.jsonrpc.org/specification) protocol that extends
 a raw [WebSocket](https://www.w3.org/TR/websockets/) connection with
-proxied peer to peer functionality. It may be used directly or as a reliable fallback / proxy or to establish other types of peer to peer connectivity (a signaling server for [WebRTC](https://webrtc.org/), for example).
+proxied peer to peer functionality. It may be used directly, as a reliable fallback, or to establish other types of peer to peer connectivity (a signaling server for [WebRTC](https://webrtc.org/), for example).
 
  **This document describes the installation and operation of a basic, Node.js-based WebSocket Sessions server.**
 
