@@ -1,14 +1,14 @@
 # Getting started with CypherPoker.JS #
 
-The `CypherPoker` class is the gateway to CypherPoker.JS, providing lobby, table, and game management functionality in a single interface.
+The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) class is the gateway to CypherPoker.JS, providing lobby, table, and game management functionality in a single interface.
 
 Each instance of the class is associated with one peer-to-peer networking connection in an isolated container, such as a WebSocket Session, which allows for multiple discrete connections in a single runtime (e.g. browser).
 
-Another way to look at this is that each `CypherPoker` class represents a unique player and lobby connection that can have multiple open tables and games within it.
+Another way to look at this is that each [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) class represents a unique player and lobby connection that can have multiple open tables and games within it.
 
 ## Creating an Instance ##
 
-The `CypherPoker` class requires a number of other classes and scripts to be present before it can be instantiated. These files can vary depending on the type of peer-to-peer networking being used and the game being managed. However, since it extends the `EventDispatcher` class, this class **must** be present.
+The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) class requires a number of other classes and scripts to be present before it can be instantiated. These files can vary depending on the type of peer-to-peer networking being used and the game being managed. However, since it extends the `EventDispatcher` class, this class **must** be present.
 
 A typical `<head>` tag in your main HTML file looks something like this:
 
@@ -54,7 +54,7 @@ Because the `settings` object is also shared with games it often contains additi
 
 Note that the `create` property is a JavaScript code snippet that's executed to create the instance for that category (`p2p` or `crypto`). Other properties are specific to the class being instantiated and will differ.
 
-Creating a new `CypherPoker` instance is simply a matter of passing the `settings` object to the constructor:
+Creating a new [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance is simply a matter of passing the `settings` object to the constructor:
 
 ```
 var settings={
@@ -82,7 +82,7 @@ cypherpoker.start().then(result => {
 });
 ```
 
-Like most of CypherPoker.JS, you can also use event listeners (or hybrid [event-promises](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/EventPromise.js)), with the `CypherPoker` instance:
+Like most of CypherPoker.JS, you can also use event listeners (or hybrid [event-promises](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/EventPromise.js)), with the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance:
 
 ```
 function onCypherPokerStart(event) {
@@ -97,11 +97,11 @@ These events are detailed in the accompanying [code documentation](https://monic
 
 ## Creating a Table ##
 
-A `CypherPoker` table is simply an invitational group of peers that's owned and managed by another peer such as us.
+A [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) table is simply an invitational group of peers that's owned and managed by another peer such as us.
 
 Another way to look at a table is as a traditional online chat room in which one of the participants is also the owner/manager of the room.
 
-Creating a table through the `CypherPoker` instance requires just two parameters, a _table name_ and required _number_ of peers (other than ourselves):
+Creating a table through the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance requires just two parameters, a _table name_ and required _number_ of peers (other than ourselves):
 
 ```
 cypherpoker.createTable("New Table", 2);
@@ -161,13 +161,13 @@ console.log(JSON.stringify(tableObj));
 
 ## Joining a Table ##
 
-The `CypherPoker` instance provides a convenient way to capture new table announcements; simply set the instance's `captureNewTables` property to `true`:
+The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance provides a convenient way to capture new table announcements; simply set the instance's `captureNewTables` property to `true`:
 
 ```
 cypherpoker.captureNewTables = true;
 ```
 
-The `CypherPoker` instance will dispatch a "tablenew" event every time it receives a new, unique table from a peer:
+The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance will dispatch a "tablenew" event every time it receives a new, unique table from a peer:
 
 ```
 function onAnnounceNewTable(event) {
@@ -202,7 +202,7 @@ cypherpoker.onEventPromise("tablenew").then(event => {
    console.log(JSON.stringify(tableObj));
 });
 ```
-When capturing tables, the `CypherPoker` instance automatically adds them to its `announcedTables` array. We then pass one of these [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/global.html#TableObject) elements to the `joinTable` function:
+When capturing tables, the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance automatically adds them to its `announcedTables` array. We then pass one of these [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/global.html#TableObject) elements to the `joinTable` function:
 
 ```
 cypherpoker.joinTable(cypherpoker.announcedTables[0]);
@@ -233,7 +233,7 @@ cypherpoker.joinTable(cypherpoker.announcedTables[0]).then(event => {
    console.log(cypherpoker.joinedTables[0].tableName);
 });
 ```
-Once we've joined a table it's added to the `CypherPoker` instance's `joinedTables` array with the most recently joined table at index 0.
+Once we've joined a table it's added to the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance's `joinedTables` array with the most recently joined table at index 0.
 
 When all of the required peers have joined the table, a "tableready" event is dispatched:
 ```
