@@ -235,7 +235,7 @@ cypherpoker.joinTable(cypherpoker.announcedTables[0]).then(event => {
 ```
 Once we've joined a table it's added to the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance's `joinedTables` array with the most recently joined table at index 0.
 
-When all of the required peers have joined the table, a "tableready" event is dispatched:
+<a name="table_ready"></a>When all of the required peers have joined the table, a "tableready" event is dispatched:
 ```
 function onTableReady(event) {
    console.log("The table is ready:");
@@ -282,3 +282,99 @@ async function captureMessages() {
 ```
 ---
 Keep in mind that all communication in CypherPoker.JS should be assumed to be public, even when using _semi-private_ channels such as tables. **Don't send sensitive or secret information over the peer-to-peer network!**
+
+## Creating a Game ##
+
+Before starting a game you will need ["ready" table](#table_ready) -- that is, a table where all of the required players (peers), have joined.
+
+Once we have a "ready" table we use the `cypherpoker` instance's `createGame` function:
+
+```
+//the following is just an example; additional information is usually required
+var playerInfo = new Object();
+playerInfo.firstName = "Joe";
+playerInfo.lastName = "Poker";
+
+var gameInstance = cypherpoker.createGame(cypherpoker.joinedTables[0], playerInfo);
+gameInstance.start().onEventPromise("gameready").then(event => {
+   console.log ("Game is ready.");
+}).catch (err => {
+   console.error(err.stack);
+});
+```
+
+In this example we created a game on the first joined table (`joinTables[0]`), and supplied it with information about ourselves (`playerInfo`).
+
+The `createGame` function returns a reference to a CypherPokerGame instance which manages all of the information associated with the game.
+
+To start the game, you need to call the instance's `start` function.
+
+All players need to call `createGame` and `start` before the game can begin. When the game dispatches a "gameready" event, all players have reported that they've successfully started their instance and the game is ready to be played.
+
+Game instances are pushed to the CypherPoker.JS instance's `games` array. The first game instance, for example, would be accessed using:
+
+```
+var firstGame = cypherpoker.games[0];
+```
+
+
+### Dealing Cards ###
+
+The CypherPokerGame instance tracks the state of the game internally so you won't have to manage information such as which player deals next.
+
+Because the instance will throw an exception if you try to perform an action that is currently not allowed, it's recommended that most calls be enclosed in `try..catch` blocks or include `.then` and `.catch` handlers when using `async` functions outside of an asynchronous execution context.
+
+For example, the `dealCards` function is an `async` function:
+
+```
+cypherpoker.games[0].dealCards().then(selectedCards => {
+   console.log("We've dealt new cards: " + selectedCards);
+}).catch(err => {
+   //can't deal cards right now
+   console.error (err.stack);
+})
+```
+
+You can also check the `canDeal` property to see if it's safe to call `dealCards`:
+
+```
+if (cypherpoker.games[0].canDeal) {
+   cypherpoker.games[0].dealCards();
+}
+```
+An event listener is used to listen for the "gamedeal" event whenever new cards are dealt by other players:
+
+```
+cypherpoker.games[0].addEventListener("gamedeal", event => {
+   console.log ("New cards have been dealt: "+event.cards);
+})
+```
+In CypherPoker.JS, players take turns dealing cards, in order, with the dealer initiating the first deal (private / hole cards). In other words, `dealCards` should first be called by the dealer, then by the player following the dealer, then by the next player, and so on.
+
+## Betting ##
+
+As with dealing, the CypherPokerGame instance tracks the state of game betting internally.
+
+Placing a bet is done via the asynchronous `placeBet` function:
+
+```
+cypherpoker.games[0].placeBet(10).then(result => {
+   //bet was successfully placed
+}).catch(err => {
+   //couldn't place bet
+   console.error (err.stack);
+})
+```
+
+The `canBet` property can be used to determine if we can place a bet at this time:
+
+```
+if (cypherpoker.games[0].canBet) {
+   cypherpoker.games[0].placeBet(10);
+}
+```
+The bet amount (`placeBet` parameter), can be either a `Number` or a `String` so that large values that are not natively supported by JavaScript (e.g. cryptocurrency amounts), can be used.
+
+Because this value is converted to an arbitrary-length integer it must always represent the smallest denomination of the currency being used. For example, the bet amount would be in Satoshis if using Bitcoin, Wei if using Ether, pennies if using dollars, etc.
+
+**Note: A bet amount of 0 or "0" represents a check or call action, and a bet amount of -1 or "-1" represents a fold action.**
