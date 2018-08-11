@@ -283,11 +283,11 @@ async function captureMessages() {
 ---
 Keep in mind that all communication in CypherPoker.JS should be assumed to be public, even when using _semi-private_ channels such as tables. **Don't send sensitive or secret information over the peer-to-peer network!**
 
-## Creating a Game ##
+## Creating and Starting a Game ##
 
 Before starting a game you will need ["ready" table](#table_ready) -- that is, a table where all of the required players (peers), have joined.
 
-Once we have a "ready" table we use the `cypherpoker` instance's `createGame` function:
+Once we have a "ready" table we use the `cypherpoker` instance's [createGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#createGame) function:
 
 ```
 //the following is just an example; additional information is usually required
@@ -305,13 +305,13 @@ gameInstance.start().onEventPromise("gameready").then(event => {
 
 In this example we created a game on the first joined table (`joinTables[0]`), and supplied it with information about ourselves (`playerInfo`).
 
-The `createGame` function returns a reference to a [CypherPokerGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html) instance which manages all of the information associated with the game.
+The [createGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#createGame) function returns a reference to a [CypherPokerGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html) instance which manages all of the information associated with the game.
 
-To start the game, you need to call the instance's `start` function.
+To start the game, you need to call the instance's [start](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#start) function.
 
-All players need to call `createGame` and `start` before the game can begin. When the game dispatches a "gameready" event, all players have reported that they've successfully started their instance and the game is ready to be played.
+All players need to call [createGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#createGame) and [start](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#start) before the game can begin. When the game dispatches a "gameready" event, all players have reported that they've successfully started their instance and the game is ready to be played.
 
-Game instances are pushed to the CypherPoker.JS instance's `games` array. The first game instance, for example, would be accessed using:
+Game instances are pushed to the CypherPoker instance's [games](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#games) array. The first game instance, for example, would be accessed using:
 
 ```
 var firstGame = cypherpoker.games[0];
@@ -373,7 +373,7 @@ Because this value is converted to an arbitrary-length integer it must always re
 **Note: A bet amount of 0 or "0" represents a check or call action, and a bet amount of -1 or "-1" represents a fold action.**
 
 
-The `canBet` property can be used to determine if we can place a bet at this time:
+The [canBet](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#canBet) property can be used to determine if we can place a bet at this time:
 
 ```
 if (cypherpoker.games[0].canBet) {
@@ -381,7 +381,7 @@ if (cypherpoker.games[0].canBet) {
 }
 ```
 
-The `bettingDone` property indicates whether the current round of betting is complete (i.e. new cards may be dealt or the game is done):
+The [bettingDone](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#bettingDone) property indicates whether the current round of betting is complete (i.e. new cards may be dealt or the game is done):
 
 ```
 if (cypherpoker.games[0].bettingDone) {
