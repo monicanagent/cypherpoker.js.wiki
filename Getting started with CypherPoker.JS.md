@@ -305,7 +305,7 @@ gameInstance.start().onEventPromise("gameready").then(event => {
 
 In this example we created a game on the first joined table (`joinTables[0]`), and supplied it with information about ourselves (`playerInfo`).
 
-The `createGame` function returns a reference to a CypherPokerGame instance which manages all of the information associated with the game.
+The `createGame` function returns a reference to a [CypherPokerGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html) instance which manages all of the information associated with the game.
 
 To start the game, you need to call the instance's `start` function.
 
@@ -320,11 +320,11 @@ var firstGame = cypherpoker.games[0];
 
 ### Dealing Cards ###
 
-The CypherPokerGame instance tracks the state of the game internally so you won't have to manage information such as which player deals next.
+The [CypherPokerGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html) instance tracks the state of the game internally so you won't have to manage information such as which player deals next.
 
 Because the instance will throw an exception if you try to perform an action that is currently not allowed, it's recommended that most calls be enclosed in `try..catch` blocks or include `.then` and `.catch` handlers when using `async` functions outside of an asynchronous execution context.
 
-For example, the `dealCards` function is an `async` function:
+For example, the [dealCards](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#dealCards) function is an `async` function:
 
 ```
 cypherpoker.games[0].dealCards().then(selectedCards => {
@@ -335,27 +335,27 @@ cypherpoker.games[0].dealCards().then(selectedCards => {
 })
 ```
 
-You can also check the `canDeal` property to see if it's safe to call `dealCards`:
+You can also check the [canDeal](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#canDeal) property to see if it's safe to call [dealCards](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#dealCards):
 
 ```
 if (cypherpoker.games[0].canDeal) {
    cypherpoker.games[0].dealCards();
 }
 ```
-An event listener is used to listen for the "gamedeal" event whenever new cards are dealt by other players:
+An event listener is used to listen for the ["gamedeal"](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#event:gamedeal) event whenever new cards are dealt by other players:
 
 ```
 cypherpoker.games[0].addEventListener("gamedeal", event => {
    console.log ("New cards have been dealt: "+event.cards);
 })
 ```
-In CypherPoker.JS, players take turns dealing cards, in order, with the dealer initiating the first deal (private / hole cards). In other words, `dealCards` should first be called by the dealer, then by the player following the dealer, then by the next player, and so on.
+In CypherPoker.JS, players take turns dealing cards, in order, with the dealer initiating the first deal (private / hole cards). In other words, [dealCards](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#dealCards) should first be called by the dealer, then by the player following the dealer, then by the next player, and so on.
 
 ## Betting ##
 
-As with dealing, the CypherPokerGame instance tracks the state of game betting internally.
+As with dealing, the [CypherPokerGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html) instance tracks the state of game betting internally.
 
-Placing a bet is done via the asynchronous `placeBet` function:
+Placing a bet is done via the asynchronous [placeBet](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#placeBet) function:
 
 ```
 cypherpoker.games[0].placeBet(10).then(result => {
@@ -366,6 +366,13 @@ cypherpoker.games[0].placeBet(10).then(result => {
 })
 ```
 
+The bet amount, or [placeBet](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#placeBet) parameter, can be either a `Number` or a `String` so that large values that are not natively supported by JavaScript (e.g. cryptocurrency amounts), can be used.
+
+Because this value is converted to an arbitrary-length integer it must always represent the smallest denomination of the currency being used. For example, the bet amount would be in Satoshis if using Bitcoin, Wei if using Ether, pennies if using dollars, etc.
+
+**Note: A bet amount of 0 or "0" represents a check or call action, and a bet amount of -1 or "-1" represents a fold action.**
+
+
 The `canBet` property can be used to determine if we can place a bet at this time:
 
 ```
@@ -373,8 +380,11 @@ if (cypherpoker.games[0].canBet) {
    cypherpoker.games[0].placeBet(10);
 }
 ```
-The bet amount (`placeBet` parameter), can be either a `Number` or a `String` so that large values that are not natively supported by JavaScript (e.g. cryptocurrency amounts), can be used.
 
-Because this value is converted to an arbitrary-length integer it must always represent the smallest denomination of the currency being used. For example, the bet amount would be in Satoshis if using Bitcoin, Wei if using Ether, pennies if using dollars, etc.
+The `bettingDone` property indicates whether the current round of betting is complete (i.e. new cards may be dealt or the game is done):
 
-**Note: A bet amount of 0 or "0" represents a check or call action, and a bet amount of -1 or "-1" represents a fold action.**
+```
+if (cypherpoker.games[0].bettingDone) {
+   console.log("The current round of betting is done.");
+}
+```
