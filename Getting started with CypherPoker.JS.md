@@ -4,11 +4,11 @@ The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src
 
 Each instance of the class is associated with one peer-to-peer networking connection in an isolated container, such as a WebSocket Session, which allows for multiple discrete connections in a single runtime (e.g. browser).
 
-Another way to look at this is that each [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) class represents a unique player and lobby connection that can have multiple open tables and games within it.
+In other words, each [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) class instance represents a unique player and lobby connection that can have multiple open tables and games within it.
 
 ## Creating an Instance ##
 
-The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) class requires a number of other classes and scripts to be present before it can be instantiated. These files can vary depending on the type of peer-to-peer networking being used and the game being managed. However, since it extends the `EventDispatcher` class, this class **must** be present.
+The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) class requires a number of other classes and scripts to be present before it can be instantiated. These files can vary depending on the type of peer-to-peer networking being used and the game being managed. However, since it extends the [EventDispatcher](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/libs/EventDispatcher.js) class, this class **must** be present.
 
 A typical `<head>` tag in your main HTML file looks something like this:
 
@@ -36,7 +36,7 @@ The project's [index.js](https://github.com/monicanagent/cypherpoker.js/blob/mas
 
 Along with these scripts we also need to include a `settings` object. This can be included in the page's scripts or markup, or can be loaded from an external `.json` file as demonstrated in the [index.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/index.js) file.
 
-Because the `settings` object is also shared with games it often contains additional information but at minimum it must specify the default peer-to-peer and cryptography interfaces:
+Because the [settings](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#settings) object is also shared with games it often contains additional information but at minimum it must specify the default peer-to-peer and cryptography interfaces:
 
 ```
 {
@@ -54,7 +54,7 @@ Because the `settings` object is also shared with games it often contains additi
 
 Note that the `create` property is a JavaScript code snippet that's executed to create the instance for that category (`p2p` or `crypto`). Other properties are specific to the class being instantiated and will differ.
 
-Creating a new [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance is simply a matter of passing the `settings` object to the constructor:
+Creating a new [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance is simply a matter of passing the [settings](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#settings) object to the constructor:
 
 ```
 var settings={
@@ -72,7 +72,7 @@ var settings={
 var cypherpoker = new CypherPoker(settings);
 ```
 
-If you need to further configure the new instance you can do so prior to calling its `start` function:
+If you need to further configure the new instance you can do so prior to calling its [start](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#start) function:
 
 ```
 cypherpoker.start().then(result => {
@@ -313,7 +313,7 @@ To start the game, you need to call the instance's [start](https://monicanagent.
 
 All players need to call [createGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#createGame) and [start](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#start) before the game can begin. When the game dispatches a ["gameready"](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#event:gameready) event, all players have reported that they've successfully started their instance and the game is ready to be played.
 
-Game instances are pushed to the CypherPoker instance's [games](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#games) array. The first game instance, for example, would be accessed using:
+Game instances are automatically pushed to the CypherPoker instance's [games](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#games) array. The first game instance, for example, would be accessed using:
 
 ```
 var firstGame = cypherpoker.games[0];
