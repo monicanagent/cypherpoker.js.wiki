@@ -1,5 +1,3 @@
-# Getting started with CypherPoker.JS #
-
 The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) class is the gateway to CypherPoker.JS, providing lobby, table, and game management functionality in a single interface.
 
 Each instance of the class is associated with one peer-to-peer networking connection in an isolated container, such as a WebSocket Session, which allows for multiple discrete connections in a single runtime (e.g. browser).
