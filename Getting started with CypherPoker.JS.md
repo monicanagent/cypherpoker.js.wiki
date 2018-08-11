@@ -32,7 +32,7 @@ A typical `<head>` tag in your main HTML file looks something like this:
 
 The project's [index.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/index.js) file demonstrates how these files can be loaded dynamically at runtime instead of declaring them in the header.
 
-Along with these scripts we also need to include a `settings` object. This can be included in the page's scripts or markup, or can be loaded from an external `.json` file as demonstrated in the [index.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/index.js) file.
+Along with these scripts we also need to include a [settings](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#settings) object. This can be included in the page's scripts or markup, or can be loaded from an external `.json` file as demonstrated in the [index.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/index.js) file.
 
 Because the [settings](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#settings) object is also shared with games it often contains additional information but at minimum it must specify the default peer-to-peer and cryptography interfaces:
 
