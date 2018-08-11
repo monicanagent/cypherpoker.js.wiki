@@ -146,7 +146,7 @@ var activateBeacon = false;
 var tableObj = cypherpoker.createTable("New Table", 2, tableInfo, tableID, activateBeacon);
 ```
 
-The function returns a [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/global.html#TableObject) instance that contains information about the newly created table.
+The function returns a [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#TableObject) instance that contains information about the newly created table.
 
 Although we typically provide additional information for a table intended for a game (`tableInfo`), this is not a requirement.
 
@@ -200,7 +200,7 @@ cypherpoker.onEventPromise("tablenew").then(event => {
    console.log(JSON.stringify(tableObj));
 });
 ```
-When capturing tables, the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance automatically adds them to its [announcedTables](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#announcedTables) array. We then pass one of these [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/global.html#TableObject) elements to the [joinTable](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#joinTable) function:
+When capturing tables, the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance automatically adds them to its [announcedTables](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#announcedTables) array. We then pass one of these [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#TableObject) elements to the [joinTable](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#joinTable) function:
 
 ```
 cypherpoker.joinTable(cypherpoker.announcedTables[0]);
@@ -215,7 +215,7 @@ cypherpoker.joinTable(cypherpoker.announcedTables[0]).then(event => {
 });
 ```
 
-We can also join a table by supplying the stringified [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/global.html#TableObject) received through [some other means](#alt_join):
+We can also join a table by supplying the stringified [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#TableObject) received through [some other means](#alt_join):
 ```
 var tableObj={
    "tableID":"4508443642206996",
