@@ -167,7 +167,7 @@ The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src
 cypherpoker.captureNewTables = true;
 ```
 
-The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance will dispatch a "tablenew" event every time it receives a new, unique table from a peer:
+The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance will dispatch a ["tablenew"](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#event:tablenew) event every time it receives a new, unique table from a peer:
 
 ```
 function onAnnounceNewTable(event) {
@@ -208,7 +208,7 @@ When capturing tables, the [CypherPoker](https://github.com/monicanagent/cypherp
 cypherpoker.joinTable(cypherpoker.announcedTables[0]);
 ```
 
-This function returns a promise that will resolve when we've successfully joined the table (a "tablejoin" event is dispatched when other peers join the table):
+This function returns a promise that will resolve when we've successfully joined the table (a ["tablejoin"](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#event:tablejoin) event is dispatched when other peers join the table):
 
 ```
 cypherpoker.joinTable(cypherpoker.announcedTables[0]).then(event => {
@@ -235,7 +235,7 @@ cypherpoker.joinTable(cypherpoker.announcedTables[0]).then(event => {
 ```
 Once we've joined a table it's added to the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance's `joinedTables` array with the most recently joined table at index 0.
 
-<a name="table_ready"></a>When all of the required peers have joined the table, a "tableready" event is dispatched:
+<a name="table_ready"></a>When all of the required peers have joined the table, a ["tableready"](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#event:tableready) event is dispatched:
 ```
 function onTableReady(event) {
    console.log("The table is ready:");
@@ -258,7 +258,7 @@ cypherpoker.sendToTable(cypherpoker.joinedTables[0], "Hello!");
 
 ### Receiving ###
 
-Receiving messages is achieved by listening to the "tablemsg" event:
+Receiving messages is achieved by listening to the ["tablemsg"](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#event:tablemsg) event:
 
 ```
 function onTableMessage(event) {
@@ -309,7 +309,7 @@ The [createGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherP
 
 To start the game, you need to call the instance's [start](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#start) function.
 
-All players need to call [createGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#createGame) and [start](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#start) before the game can begin. When the game dispatches a "gameready" event, all players have reported that they've successfully started their instance and the game is ready to be played.
+All players need to call [createGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#createGame) and [start](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#start) before the game can begin. When the game dispatches a ["gameready"](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#event:gameready) event, all players have reported that they've successfully started their instance and the game is ready to be played.
 
 Game instances are pushed to the CypherPoker instance's [games](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#games) array. The first game instance, for example, would be accessed using:
 
