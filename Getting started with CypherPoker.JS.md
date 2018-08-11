@@ -136,7 +136,7 @@ cypherpoker.createTable("New Table", requiredPeers);
 cypherpoker.createTable("New Table", 2);
 ```
 
-The `createTable` function accepts some additional parameters:
+The [createTable](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#createTable) function accepts some additional parameters:
 
 ```
 var tableInfo = {
@@ -161,7 +161,7 @@ console.log(JSON.stringify(tableObj));
 
 ## Joining a Table ##
 
-The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance provides a convenient way to capture new table announcements; simply set the instance's `captureNewTables` property to `true`:
+The [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance provides a convenient way to capture new table announcements; simply set the instance's [captureNewTables](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#captureNewTables) property to `true`:
 
 ```
 cypherpoker.captureNewTables = true;
@@ -202,7 +202,7 @@ cypherpoker.onEventPromise("tablenew").then(event => {
    console.log(JSON.stringify(tableObj));
 });
 ```
-When capturing tables, the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance automatically adds them to its `announcedTables` array. We then pass one of these [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/global.html#TableObject) elements to the `joinTable` function:
+When capturing tables, the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance automatically adds them to its [announcedTables](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#announcedTables) array. We then pass one of these [TableObject](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/global.html#TableObject) elements to the [joinTable](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#joinTable) function:
 
 ```
 cypherpoker.joinTable(cypherpoker.announcedTables[0]);
@@ -233,7 +233,7 @@ cypherpoker.joinTable(cypherpoker.announcedTables[0]).then(event => {
    console.log(cypherpoker.joinedTables[0].tableName);
 });
 ```
-Once we've joined a table it's added to the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance's `joinedTables` array with the most recently joined table at index 0.
+Once we've joined a table it's added to the [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance's [joinedTables](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#joinedTables) array with the most recently joined table at index 0.
 
 <a name="table_ready"></a>When all of the required peers have joined the table, a ["tableready"](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#event:tableready) event is dispatched:
 ```
@@ -250,7 +250,7 @@ We may communicate with a table even if all required peers have not yet joined; 
 
 ### Sending ###
 
-Once we've joined the table we can send messages to its other peers using the `sendToTable` function:
+Once we've joined the table we can send messages to its other peers using the [sendToTable](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#sendToTable) function:
 
 ```
 cypherpoker.sendToTable(cypherpoker.joinedTables[0], "Hello!");
@@ -281,7 +281,9 @@ async function captureMessages() {
 }
 ```
 ---
-Keep in mind that all communication in CypherPoker.JS should be assumed to be public, even when using _semi-private_ channels such as tables. **Don't send sensitive or secret information over the peer-to-peer network!**
+Keep in mind that all communication in CypherPoker.JS should be assumed to be public, even when using _semi-private_ channels such as tables.
+
+ **Don't send sensitive or secret information over the peer-to-peer network!**
 
 ## Creating and Starting a Game ##
 
