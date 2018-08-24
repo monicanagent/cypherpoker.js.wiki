@@ -388,3 +388,13 @@ if (cypherpoker.games[0].bettingDone) {
    console.log("The current round of betting is done.");
 }
 ```
+
+The [gameDone](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPokerGame.html#gameDone) property becomes true when the current game or hand is complete (all cards dealt and final round of betting complete, or all but one player have folded):
+
+```
+if (cypherpoker.games[0].gameDone) {
+   console.log("The current game / hand is done.");
+   //automatically restart the game
+   cypherpoker.games[0].restartGame();
+}
+```
