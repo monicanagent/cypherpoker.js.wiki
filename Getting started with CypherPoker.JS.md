@@ -285,7 +285,7 @@ Keep in mind that all communication in CypherPoker.JS should be assumed to be pu
 
 ## Creating and Starting a Game ##
 
-Before starting a game you will need ["ready" table](#table_ready) -- that is, a table where all of the required players (peers), have joined.
+Before starting a game you will need a ["ready" table](#table_ready) -- that is, a table where all of the required players (peers), have joined.
 
 Once we have a "ready" table we use the `cypherpoker` instance's [createGame](https://monicanagent.github.io/cypherpoker.js/web/0.0.1/CypherPoker.html#createGame) function:
 
