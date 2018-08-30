@@ -226,7 +226,7 @@ var tableObj={
    "tableInfo":{}
 }
 
-cypherpoker.joinTable(cypherpoker.announcedTables[0]).then(event => {
+cypherpoker.joinTable(tableObj).then(event => {
    console.log("We've joined the table:");
    console.log(cypherpoker.joinedTables[0].tableName);
 });
