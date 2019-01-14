@@ -180,7 +180,7 @@ These files are required by [WSS.js](https://github.com/monicanagent/cypherpoker
 
 ### Optional: Build client code documentation ###
 
-The client code documentation can be accessed online at: [https://monicanagent.github.io/cypherpoker.js/web/0.2.0/index.html](https://monicanagent.github.io/cypherpoker.js/web/0.2.0/index.html)
+The client code documentation can be accessed online at: [https://monicanagent.github.io/cypherpoker.js/web/0.3.1/index.html](https://monicanagent.github.io/cypherpoker.js/web/0.3.1/index.html)
 
 ...or you can generate it in a subfolder named `docs` in the repository's `web` folder by following these steps:
 
