@@ -53,7 +53,7 @@ Once all of the dependencies have been installed and built a post-install script
 For most options you can simply type ENTER to choose the default (recommended) option. If you make a mistake or change your mind during the configuration process you'll have the option to re-start at the end.<br/><br/>
 You can also launch the post-install script manually by typing:<br/>
 <code>npm run-script postinstall</code><br/><br/>
-If you'd like to generate Bitcoin HD wallets outside of the configuration process you can use the [newHDWallet utility](https://github.com/monicanagent/cypherpoker.js/blob/master/src/server/utils/newHDWallet.js) (run <code>node newHDWallet</code> or <code>node newHDWallet testnet</code> from the <code>...trunk/src/server/utils</code> folder), or use the web version: [https://monicanagent.github.io/cypherpoker.js/utils/HDWalletGenerator/](https://monicanagent.github.io/cypherpoker.js/utils/HDWalletGenerator/)
+If you'd like to generate Bitcoin HD wallets outside of the configuration process you can use the [newHDWallet utility](https://github.com/monicanagent/cypherpoker.js/blob/master/src/server/utils/newHDWallet.js) (run <code>node newHDWallet</code> or <code>node newHDWallet testnet</code> from the <code>...trunk/src/server/utils</code> folder), or use the web version:<br/>[https://monicanagent.github.io/cypherpoker.js/utils/HDWalletGenerator/](https://monicanagent.github.io/cypherpoker.js/utils/HDWalletGenerator/)
 
 ---
 
