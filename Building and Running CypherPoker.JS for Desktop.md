@@ -29,7 +29,7 @@ sure that you replace your custom path and folder name with the defaults in step
 **a)** [Open a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
 <code>cd %USERPROFILE%\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...or...<br/>
-<code>cd c:\Users\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
+<code>cd c:\Users\\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
 **b)** Then type:<br/>
 <code>npm install</code><br/><br/>
@@ -62,7 +62,7 @@ You can also launch the post-install script manually by typing:<br/>
 **a)** If not already open, [launch a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
 <code>cd %USERPROFILE%\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...or...<br/>
-<code>cd c:\Users\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
+<code>cd c:\Users\\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
 **b)** Then type:<br/>
 <code>npm start</code><br/><br/>
