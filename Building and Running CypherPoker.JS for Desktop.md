@@ -1,4 +1,4 @@
-The desktop ([Electron](https://electronjs.org/)) version of CypherPoker.JS is available for Windows, MacOS, and Linux. This wiki page describes how to build and manually launch the application.
+The desktop ([Electron](https://electronjs.org/)) version of CypherPoker.JS is available for Windows, macOS, and Linux. This wiki page describes how to build and manually (from the command line), launch the application.
 
 ### Building CypherPoker.JS for Desktop
 
@@ -11,7 +11,7 @@ You can also install Node.js from the command line:<br/>[https://nodejs.org/en/d
 
 ##### 2. Install Python 2.7 (_required to build some native binaries_)
 
-Download and install Python v2.7 for Windows or MacOS from here:<br/>[https://www.python.org/download/releases/2.7/](https://www.python.org/download/releases/2.7/)<br/><br/>
+Download and install Python v2.7 for Windows or macOS from here:<br/>[https://www.python.org/download/releases/2.7/](https://www.python.org/download/releases/2.7/)<br/><br/>
 On Linux systems Python v2.7 may already be installed. To check your version, and to install if necessary, visit:<br/>[https://docs.python-guide.org/starting/install/linux/](https://docs.python-guide.org/starting/install/linux/)<br/>
 
 _(note that newer versions of Python usually cause fatal errors during the build process!)_<br/><br/>
@@ -20,19 +20,28 @@ _(note that newer versions of Python usually cause fatal errors during the build
 
 **a)** Download a ZIP archive of the repository from here: [https://github.com/monicanagent/cypherpoker.js/archive/master.zip](https://github.com/monicanagent/cypherpoker.js/archive/master.zip)<br/><br/>
 ...or click on the green "_Clone or Download_" button on the repository homepage to either download the ZIP file or clone it to your desktop using something like [GitHub Desktop](https://desktop.github.com/): [https://github.com/monicanagent/cypherpoker.js](https://github.com/monicanagent/cypherpoker.js)<br/><br/>
-**b)** If you downloaded the ZIP file, unzip it now to a folder named "_cypherpoker_" on your desktop (Windows or MacOS), or in your "_home_" folder (Linux). The folder name and location aren't requirements, just make
+**b)** If you downloaded the ZIP file, unzip it now to a folder named "_cypherpoker_" on your desktop (Windows or macOS), or in your "_home_" folder (Linux). The folder name and location aren't requirements, just make
 sure that you replace your custom path and folder name with the defaults in step 4 below.<br/><br/>
 
 ##### 4. Build the Application and its Dependencies
 
 ##### Windows
-**a)** Open a command prompt (Start -> Run -> "_cmd_"), and type:<br/>
-<code>cd c:\Users\USER_NAME\Desktop\cypherpoker\trunk\src\desktop</code><br/>
-...where <code>USER_NAME</code> is your windows login.<br/>
+**a)** [Open a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
+<code>cd %USERPROFILE%\Desktop\cypherpoker\trunk\src\desktop</code><br/>
+...or...</br>
+<code>cd c:\Users\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
+...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
 **b)** Then type:<br/>
 <code>npm install</code><br/><br/>
-##### MacOS or Linux
-**a)** Open a new terminal window and type:<br/>
+##### macOS
+**a)** [Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
+<code>cd /Users/(USER_NAME)/Desktop/cypherpoker/trunk/src/desktop/</code><br/>
+...where <code>(USER_NAME)</code> is [your user name](https://discussions.apple.com/thread/7443049).<br/>
+**b)** Then type:<br/>
+<code>npm install</code><br/><br/>
+
+##### Linux
+**a)** [Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
 <code>cd ~/cypherpoker/trunk/src/desktop</code><br/>
 **b)** Then type:<br/>
 <code>npm install</code><br/><br/>
@@ -40,8 +49,8 @@ _(note that these paths may vary if you chose a non-standard location for your f
 
 ##### 5. Configure the Application
 
-Once all of the dependencies have been installed and built, a post-install script will guide you through the initial setup. For most options you can simply type ENTER to choose the default (recommended) option.<br/><br/>
-If you make a mistake during the configuration you'll have the option to re-start at the end.<br/><br/>
+Once all of the dependencies have been installed and built a post-install script will guide you through the initial configuration.<br/><br/>
+For most options you can simply type ENTER to choose the default (recommended) option. If you make a mistake or change your mind during the configuration process you'll have the option to re-start at the end.<br/><br/>
 You can also launch the post-install script manually by typing:<br/>
 <code>npm run-script postinstall</code>
 
@@ -50,13 +59,23 @@ You can also launch the post-install script manually by typing:<br/>
 ### Running CypherPoker.JS for Desktop
 
 ##### Windows
-**a)** If not already open, launch a command prompt (Start -> Run -> "_cmd_"), and type:<br/>
-<code>cd c:\Users\USER_NAME\Desktop\cypherpoker\trunk\src\desktop</code><br/>
-...where <code>USER_NAME</code> is your windows login.<br/>
+**a)** If not already open, [launch a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
+<code>cd %USERPROFILE%\Desktop\cypherpoker\trunk\src\desktop</code><br/>
+...or...</br>
+<code>cd c:\Users\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
+...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
 **b)** Then type:<br/>
 <code>npm start</code><br/><br/>
-##### MacOS or Linux
-**a)**  If not already open, launch a new terminal window and type:<br/>
+
+##### macOS
+**a)** If not already open, [launch a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
+<code>cd /Users/(USER_NAME)/Desktop/cypherpoker/trunk/src/desktop/</code><br/>
+...where <code>(USER_NAME)</code> is [your user name](https://discussions.apple.com/thread/7443049).<br/>
+**b)** Then type:<br/>
+<code>npm start</code><br/><br/>
+
+##### Linux
+**a)**  If not already open, [launch a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
 <code>cd ~/cypherpoker/trunk/src/desktop</code><br/>
 **b)** Then type:<br/>
 <code>npm start</code><br/><br/>

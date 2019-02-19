@@ -38,7 +38,7 @@ On most systems, typing CTRL-C in the open server window will stop the server. T
 
 ### Optional: Build server code documentation ###
 
-The server code documentation can be accessed online at: [https://monicanagent.github.io/cypherpoker.js/server/0.3.1/index.html](https://monicanagent.github.io/cypherpoker.js/server/0.3.1/index.html)
+The server code documentation can be accessed online at: [https://monicanagent.github.io/cypherpoker.js/server/0.3.2/index.html](https://monicanagent.github.io/cypherpoker.js/server/0.3.2/index.html)
 
 ...or you can generate it in a subfolder named "docs" by changing to the **server root directory** (Step 1.4), and following these steps:
 
