@@ -25,27 +25,52 @@ sure that you replace your custom path and folder name with the defaults in step
 
 ##### 4. Build the Application and its Dependencies
 
-##### Windows
-**a)** [Open a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
+Note that the commands below differ slightly depending on if you've downloaded a ZIP archive of the project or if you've cloned the repository.
+
+##### On Windows
+**a)** If you downloaded a ZIP archive of the project:<br/><br/>
+[Open a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
+<code>cd %USERPROFILE%\Desktop\cypherpoker\cypherpoker.js-master\src\desktop</code><br/>
+...or...<br/>
+<code>cd c:\Users\\(USER_NAME)\Desktop\cypherpoker\cypherpoker.js-master\src\desktop</code><br/>
+...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
+<br/>
+If you cloned the repository:<br/><br/>
+[Open a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
 <code>cd %USERPROFILE%\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...or...<br/>
 <code>cd c:\Users\\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
 **b)** Then type:<br/>
 <code>npm install</code><br/><br/>
-##### macOS
-**a)** [Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
-<code>cd /Users/(USER_NAME)/Desktop/cypherpoker/trunk/src/desktop/</code><br/>
+##### On macOS
+**a)** If you downloaded a ZIP archive of the project:<br/><br/>
+[Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
+<code>cd /Users/(USER_NAME)/Desktop/cypherpoker/cypherpoker.js-master/src/desktop</code><br/>
 ...where <code>(USER_NAME)</code> is [your user name](https://discussions.apple.com/thread/7443049).<br/>
 **b)** Then type:<br/>
 <code>npm install</code><br/><br/>
+<br/>
+If you cloned the repository:<br/><br/>
+[Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
+<code>cd /Users/(USER_NAME)/Desktop/cypherpoker/trunk/src/desktop/</code><br/>
+...where <code>(USER_NAME)</code> is [your user name](https://discussions.apple.com/thread/7443049).<br/>
+<br/>
+<br/>**b)** Then type:<br/>
+<code>npm install</code><br/><br/>
 
-##### Linux
-**a)** [Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
-<code>cd ~/cypherpoker/trunk/src/desktop</code><br/>
+##### On Linux
+**a)**  If you downloaded a ZIP archive of the project:<br/><br/>
+[Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
+<code>cd cd ~/Desktop/cypherpoker/cypherpoker.js-master/src/desktop</code><br/>
+<br/>
+If you cloned the repository:<br/><br/>
+[Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
+<code>cd ~/Desktop/cypherpoker/trunk/src/desktop</code><br/>
+<br/>
 **b)** Then type:<br/>
 <code>npm install</code><br/><br/>
-_(note that these paths may vary if you chose a non-standard location for your files in step 3)_<br/><br/>
+
 
 ##### 5. Configure the Application
 
@@ -60,24 +85,52 @@ If you'd like to generate Bitcoin HD wallets outside of the configuration proces
 ### Running CypherPoker.JS for Desktop
 
 ##### Windows
-**a)** If not already open, [launch a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
+**a)** If you downloaded a ZIP archive of the project:<br/><br/>
+[Open a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
+<code>cd %USERPROFILE%\Desktop\cypherpoker\cypherpoker.js-master\src\desktop</code><br/>
+...or...<br/>
+<code>cd c:\Users\\(USER_NAME)\Desktop\cypherpoker\cypherpoker.js-master\src\desktop</code><br/>
+...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
+<br/>
+If you cloned the repository:<br/><br/>
+[Open a command prompt](https://www.wikihow.com/Open-the-Command-Prompt-in-Windows) and type:<br/>
 <code>cd %USERPROFILE%\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...or...<br/>
 <code>cd c:\Users\\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
+<br/>
 **b)** Then type:<br/>
 <code>npm start</code><br/><br/>
 
 ##### macOS
-**a)** If not already open, [launch a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
+**a)** If you downloaded a ZIP archive of the project:<br/><br/>
+[Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
+<code>cd /Users/(USER_NAME)/Desktop/cypherpoker/cypherpoker.js-master/src/desktop</code><br/>
+...where <code>(USER_NAME)</code> is [your user name](https://discussions.apple.com/thread/7443049).<br/>
+**b)** Then type:<br/>
+<code>npm install</code><br/><br/>
+<br/>
+If you cloned the repository:<br/><br/>
+[Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
 <code>cd /Users/(USER_NAME)/Desktop/cypherpoker/trunk/src/desktop/</code><br/>
 ...where <code>(USER_NAME)</code> is [your user name](https://discussions.apple.com/thread/7443049).<br/>
+<br/>
 **b)** Then type:<br/>
 <code>npm start</code><br/><br/>
 
 ##### Linux
-**a)**  If not already open, [launch a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
-<code>cd ~/cypherpoker/trunk/src/desktop</code><br/>
-**b)** Then type:<br/>
+**a)**  If you downloaded a ZIP archive of the project:<br/><br/>
+[Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
+<code>cd cd ~/Desktop/cypherpoker/cypherpoker.js-master/src/desktop</code><br/>
+<br/>
+If you cloned the repository:<br/><br/>
+[Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
+<code>cd ~/Desktop/cypherpoker/trunk/src/desktop</code><br/>
+<br/>
 <code>npm start</code><br/><br/>
-_(note that these paths may vary if you chose a non-standard location for your files in step 3)_
+
+---
+
+### Resolving Installation Issues
+
+If the installation doesn't complete or is somehow corrupted, often the easiest solution is to delete the `desktop/npm_modules` folder and to re-run `npm install`.
