@@ -41,6 +41,7 @@ If you cloned the repository:<br/><br/>
 ...or...<br/>
 <code>cd c:\Users\\(USER_NAME)\Desktop\cypherpoker\trunk\src\desktop</code><br/>
 ...where <code>(USER_NAME)</code> is your [windows user name](https://www.windows-commandline.com/current-logged-in-user-name-command/).<br/>
+<br/>
 **b)** Then type:<br/>
 <code>npm install</code><br/><br/>
 ##### On macOS
@@ -107,8 +108,6 @@ If you cloned the repository:<br/><br/>
 [Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
 <code>cd /Users/(USER_NAME)/Desktop/cypherpoker/cypherpoker.js-master/src/desktop</code><br/>
 ...where <code>(USER_NAME)</code> is [your user name](https://discussions.apple.com/thread/7443049).<br/>
-**b)** Then type:<br/>
-<code>npm install</code><br/><br/>
 <br/>
 If you cloned the repository:<br/><br/>
 [Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Mac) and type:<br/>
