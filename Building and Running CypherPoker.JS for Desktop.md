@@ -126,6 +126,7 @@ If you cloned the repository:<br/><br/>
 [Open a new terminal window](https://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu) and type:<br/>
 <code>cd ~/Desktop/cypherpoker/trunk/src/desktop</code><br/>
 <br/>
+**b)** Then type:<br/>
 <code>npm start</code><br/><br/>
 
 ---
