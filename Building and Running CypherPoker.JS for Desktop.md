@@ -133,4 +133,4 @@ If you cloned the repository:<br/><br/>
 
 ### Resolving Installation Issues
 
-If the installation doesn't complete or is somehow corrupted, often the easiest solution is to delete the `desktop/npm_modules` folder and to re-run `npm install`.
+If the installation doesn't complete or is somehow corrupted, often the easiest solution is to delete the `... /src/desktop/npm_modules` folder and to re-run `npm install`.
