@@ -34,6 +34,7 @@ The project's [index.js](https://github.com/monicanagent/cypherpoker.js/blob/mas
 
 Along with these scripts we also need to include a [settings](https://monicanagent.github.io/cypherpoker.js/web/0.4.0/CypherPoker.html#settings) object. This can be included in the page's scripts or markup, or can be loaded from an external `.json` file as demonstrated in the [index.js](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/index.js) file.
 
+
 Because the [settings](https://monicanagent.github.io/cypherpoker.js/web/0.4.0/CypherPoker.html#settings) object is also shared with games it often contains additional information but at minimum it must specify the default peer-to-peer and cryptography interfaces:
 
 ```
@@ -52,7 +53,7 @@ Because the [settings](https://monicanagent.github.io/cypherpoker.js/web/0.4.0/C
 
 Note that the `create` property is a JavaScript code snippet that's executed to create the instance for that category (`p2p` or `crypto`). Other properties are specific to the class being instantiated and will differ.
 
-It's a good idea to check with the most recent [settings.json file](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/settings.json) used by the application to see what additional options are available.
+It's a good idea to check the most recent version of the [settings.json file](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/settings.json) in the repository to see what additional options are available.
 
 Creating a new [CypherPoker](https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPoker.js) instance is simply a matter of passing the [settings](https://monicanagent.github.io/cypherpoker.js/web/0.4.0/CypherPoker.html#settings) object to the constructor:
 
