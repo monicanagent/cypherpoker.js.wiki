@@ -6,6 +6,10 @@ The CypherPoker class is the gateway to CypherPoker.JS, providing lobby, table, 
 
 Building CypherPoker.JS for Desktop (Windows, MacOS, Linux), is a simple 5-step process. Running it is even easier.
 
+## [Customizing the CypherPoker.JS User Interface](https://github.com/monicanagent/cypherpoker.js/wiki/Customizing-the-CypherPoker.JS-User-Interface)
+
+Instructions on working with the CypherPoker.JS template system and metatags.
+
 ## [SRACrypto](https://github.com/monicanagent/cypherpoker.js/wiki/SRACrypto)
 
 The SRACrypto.js library performs the basic cryptographic operations of the SRA cryptosystem, such as those used by CypherPoker.JS
