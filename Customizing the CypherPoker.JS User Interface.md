@@ -18,7 +18,7 @@ The <a href="https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/
 
 This file defines a number of empty `<div>` elements to contain various dynamic user interface components, and is responsible for loading the startup <a href="https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/index.js"><code>.../web/scripts/index.js</code></a> file and the global <a href="https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/styles/index.css"><code>.../web/styles/index.css</code></a> stylesheet file.
 
-The `.../web/scripts/index.js` script is responsible for loading up the additional scripts in the `.../web/scripts` and `.../web/scripts/libs` directories. One of these is the <a href="https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPokerUI.js"><code>.../web/scripts/CypherPokerUI.js</code></a> which is responsible for loading the templates defined in the <a href="#index.json"><code>.../web/templates/index.json</code></a> file via the <a href="https://monicanagent.github.io/cypherpoker.js/web/0.4.1/CypherPokerUI.html#loadTemplates"><code>CypherPokerUI.loadTemplates</code></a> function.
+The `.../web/scripts/index.js` script is responsible for loading up the additional scripts in the `.../web/scripts` and `.../web/scripts/libs` directories. One of these is the <a href="https://github.com/monicanagent/cypherpoker.js/blob/master/src/web/scripts/CypherPokerUI.js"><code>.../web/scripts/CypherPokerUI.js</code></a> which is responsible for loading the templates defined in the <a href="#index.json"><code>.../web/templates/index.json</code></a> file via the <a href="https://monicanagent.github.io/cypherpoker.js/web/0.5.0/CypherPokerUI.html#loadTemplates"><code>CypherPokerUI.loadTemplates</code></a> function.
 
 ### <a id="index.json" name="index.json">.../web/templates/index.json</a>
 
@@ -44,7 +44,7 @@ The `url` property defines the URL from which this template is loaded. Note that
 
 ###### <a id="index.json_name" name="index.json_name">name</a>
 
-The `name` property is used as a parameter for the <a href="https://monicanagent.github.io/cypherpoker.js/web/0.4.1/CypherPokerUI.html#getTemplateByName"><code>CypherPokerUI.getTemplateByName</code></a> function which returns a reference to this template.
+The `name` property is used as a parameter for the <a href="https://monicanagent.github.io/cypherpoker.js/web/0.5.0/CypherPokerUI.html#getTemplateByName"><code>CypherPokerUI.getTemplateByName</code></a> function which returns a reference to this template.
 
 ###### <a id="index.json_target" name="index.json_target">target</a>
 
@@ -52,11 +52,11 @@ The `target` is a jQuery-style selector specifying where this template will be p
 
 ###### <a id="index.json_append" name="index.json_append">append</a>
 
-Specifying `append` as true causes the associated template file to be automatically appended to the <a href="#index.json_target"><code>target</code></a> element as soon as it's loaded. If false, the template must be retrieved using <a href="https://monicanagent.github.io/cypherpoker.js/web/0.4.1/CypherPokerUI.html#getTemplateByName"><code>CypherPokerUI.getTemplateByName</code></a> and appended manually.
+Specifying `append` as true causes the associated template file to be automatically appended to the <a href="#index.json_target"><code>target</code></a> element as soon as it's loaded. If false, the template must be retrieved using <a href="https://monicanagent.github.io/cypherpoker.js/web/0.5.0/CypherPokerUI.html#getTemplateByName"><code>CypherPokerUI.getTemplateByName</code></a> and appended manually.
 
 ###### <a id="index.json_hidden" name="index.json_hidden">hidden</a>
 
-If the `hidden` property is true, the template is built with the `hidden` attribute added so that it doesn't appear when it's appended to the <a href="#index.json_target"><code>target</code></a> element. The <a href="https://monicanagent.github.io/cypherpoker.js/web/0.4.1/CypherPokerUI.html#show">CypherPokerUI.show</a> function can be used to subsequently show it.
+If the `hidden` property is true, the template is built with the `hidden` attribute added so that it doesn't appear when it's appended to the <a href="#index.json_target"><code>target</code></a> element. The <a href="https://monicanagent.github.io/cypherpoker.js/web/0.5.0/CypherPokerUI.html#show">CypherPokerUI.show</a> function can be used to subsequently show it.
 
 ### <a id="templates" name="templates">.../web/templates/*.html</a>
 
@@ -128,7 +128,7 @@ The `div id="handHistoryItemCards" ...` tag contains the graphics of the winning
 
 This is a lengthy template containing help content for a variety of user interface elements (usually displayed via their associated "?" buttons). Child elements are kept individually hidden unless displayed.
 
-In the `<div id="about" ...` tag, the `%appTitle%` metatag is replaced with the application name and version (e.g. "CypherPoker.JS 0.4.1"), the `%runtime%` metatag is replaced with brief information about the host runtime environment (e.g. "web"), the `%runtimeDetails%`contains detailed information about the host runtime environment, and the `%databaseInfo%` metatag contains information about the database (if available).
+In the `<div id="about" ...` tag, the `%appTitle%` metatag is replaced with the application name and version (e.g. "CypherPoker.JS 0.5.0"), the `%runtime%` metatag is replaced with brief information about the host runtime environment (e.g. "web"), the `%runtimeDetails%`contains detailed information about the host runtime environment, and the `%databaseInfo%` metatag contains information about the database (if available).
 
 The `<div id="new_account_btc_test3" ...` and `<div id="new_account_btc" ...` tags contain sub-templates displayed when a new account is created. These sub-templates contain the `%address%` metatag which is replaced with the newly-created account address. The `%depositfee%` metatag displays the deposit fee to be deducted from a player deposit to the account.
 
