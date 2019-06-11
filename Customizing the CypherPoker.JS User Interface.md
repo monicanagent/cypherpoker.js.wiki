@@ -178,6 +178,10 @@ This template is appended to the `<div id="tableList" ...` tag of the `lobby.htm
 
 The `%tableName%` metatag displays the name of the table, as specified by the table owner / creator.
 
+The `%currencyType%` metatag displays the allowable cryptocurrency type for the table (players must use this type of account in order to join).
+
+The `%currencyNetwork%` metatag displays the allowable cryptocurrency network or sub-type for the table. 
+
 The `%numPlayers%` metatag indicates the number of players required for the table.
 
 The `%buyInAmount%` metatag displays the buy-in amount required to join the table. This amount is in the smallest denomination for the associated cryptocurrency (e.g. satoshis if Bitcoin).
