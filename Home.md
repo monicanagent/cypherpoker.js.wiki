@@ -1,3 +1,7 @@
+## [Setting up a private home game](https://github.com/monicanagent/cypherpoker.js/wiki/Setting-up-a-private-home-game)
+
+Run your own CypherPoker.JS Services Server and make it available to players.
+
 ## [Getting started with CypherPoker.JS](https://github.com/monicanagent/cypherpoker.js/wiki/Getting-started-with-CypherPoker.JS)
 
 The CypherPoker class is the gateway to CypherPoker.JS, providing lobby, table, and game management functionality in a single interface.
