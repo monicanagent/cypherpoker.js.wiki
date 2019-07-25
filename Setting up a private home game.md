@@ -1,4 +1,4 @@
-This document will guide you through the process of setting up the CypherPoker.JS Services Server to host private / home games.
+This document will guide you through the process of setting up the CypherPoker.JS Services Server to host private home games.
 
 #### 1. Download and unzip the CypherPoker.JS Windows binary
 
@@ -63,7 +63,7 @@ _-or-_ click on the "Releases" tab on the main project page (https://github.com/
 <br/>
 <br/>
 	<img src="https://user-images.githubusercontent.com/9059336/61882559-be3df580-aec6-11e9-8988-05c168edd710.png">
-
+<br/>
 	<img src="https://user-images.githubusercontent.com/9059336/61882592-cf870200-aec6-11e9-903f-407d5546528e.png">
 
 - Save and close the `config.json` file.
