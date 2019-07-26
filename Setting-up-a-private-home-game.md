@@ -56,7 +56,7 @@ _-or-_ click on the "Releases" tab on the main project page (https://github.com/
 
 <img src="https://user-images.githubusercontent.com/9059336/61834028-56df6180-ae44-11e9-8cb4-7bb0525d2aa9.png">
 
-#### 4. Configure the fees
+#### 4. Configure the Services fees
 
 - Scroll farther down the `config.json` file to the `bitcoin` and `bitcoincash` sections. Each contains a sub-section named `defaults` where you'll find a `main` (mainnet) and `test3` or `test` section. Here you can specify both the `minerFee` and the `depositfee` for each cryptocurrency and their sub-types (networks).
    - Note that each fee is **in satoshis** and must be enclosed in quotes.
