@@ -86,7 +86,7 @@ _-or-_ click on the "Releases" tab on the main project page (https://github.com/
 
 <img src="https://user-images.githubusercontent.com/9059336/61901061-edfff400-aeec-11e9-950d-eb3387f91e75.png">
 
-- Send (via email, IM, etc.), the SDB to players who want to connect to and use your services. To connect, they will need to open the `CONNECTIVITY` panel from the `MAIN MENU`, paste the provided SDB into the "_Connect using Services Descriptor Bundle (SDB)_" field, and click `CONNECT`.
+- Send the SDB (via email, IM, etc.), to players who want to connect to and use your services. To connect, they will need to open the `CONNECTIVITY` panel from the `MAIN MENU`, paste the provided SDB into the "_Connect using Services Descriptor Bundle (SDB)_" field, and click `CONNECT`.
   - Note that the web version of CypherPoker.JS doesn't include the Services control portion of the `CONNECTIVITY` interface, only the desktop version does.
 
 <img src="https://user-images.githubusercontent.com/9059336/61901247-518a2180-aeed-11e9-87cf-c01cc61d5f14.png">
